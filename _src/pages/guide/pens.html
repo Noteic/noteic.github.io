@@ -1,9 +1,9 @@
 <!--
 title: Pens
-description: Ballpoint, fountain pen and calligraphy pen in Noteic: pressure, widths, up to 12 colors, Hold for shape, Fast pen tip, Earlier pen input, ink prediction and haptic feedback.
+description: Ballpoint, fountain pen, brush pen, felt pen, pencil and calligraphy pen in Noteic: pressure, widths, up to 12 colors, Hold for shape, Fast pen tip, Earlier pen input, ink prediction and haptic feedback.
 -->
 <h1>Pens</h1>
-<p class="lead">Three pens with their own feel: ballpoint, fountain pen and calligraphy pen. Each one keeps its own widths, colors and settings.</p>
+<p class="lead">Six pens with their own feel: ballpoint, fountain pen, brush pen, felt pen, pencil and calligraphy pen. Each one keeps its own widths, colors and settings.</p>
 
 <figure>
   <img src="{{root}}assets/img/pens-colors.jpg" width="1600" height="1012" alt="“This is Noteic!” written in pink, blue, green and orange on ruled cream paper, with the toolbar on the left." loading="lazy">
@@ -12,23 +12,30 @@ description: Ballpoint, fountain pen and calligraphy pen in Noteic: pressure, wi
 <h2 id="choose-a-pen">Choose a pen</h2>
 <ol class="steps">
   <li>Tap the pen button in the toolbar. It shows the pen you used last.</li>
-  <li>Tap it again, or tap the small arrow at its bottom, to open the pen settings.</li>
-  <li>Pick <span class="ui">Ballpoint</span>, <span class="ui">Fountain pen</span> or <span class="ui">Calligraphy</span>. Under each name, a short stroke shows how that pen writes. The menu closes and you can write.</li>
+  <li>Tap it again, tap the small arrow at its bottom, or press and hold it, to open the pen menu. The arrow opens the menu without switching tools, also while the highlighter is active.</li>
+  <li>Pick <span class="ui">Ballpoint</span>, <span class="ui">Fountain pen</span>, <span class="ui">Brush pen</span>, <span class="ui">Felt pen</span>, <span class="ui">Pencil</span> or <span class="ui">Calligraphy</span>. Under each name, a short stroke shows how that pen writes. The menu closes and you can write.</li>
 </ol>
 <ul>
   <li><strong>Ballpoint:</strong> an even line. Pressure can be turned on or off.</li>
   <li><strong>Fountain pen:</strong> always reacts to pressure.</li>
+  <li><strong>Brush pen:</strong> reacts to pressure and to the direction of your stroke: thick when you draw down, thin when you draw up.</li>
+  <li><strong>Felt pen:</strong> an even line with a fine grain, like a felt tip. Pressure does not change it.</li>
+  <li><strong>Pencil:</strong> reacts to pressure and has the grain of a pencil on paper.</li>
   <li><strong>Calligraphy:</strong> a flat nib at 45°. The line gets thick or thin with the direction of your stroke, not with pressure.</li>
 </ul>
+<p>The brush pen, the felt pen and the pencil came with Noteic 1.9. They have no <span class="ui">Pressure sensitivity</span> switch: the brush pen and the pencil always use the pressure of your pen. The grain of the felt pen and the pencil also shows in <a href="{{link:guide/pdf#export-as-pdf}}">PDF exports</a>.</p>
+<figure>
+  <img src="{{root}}assets/img/new-1-9-new-pens.jpg" width="1280" height="720" alt="The new pens of Noteic 1.9: Pencil, Felt pen and Brush pen in the pen menu, which opens with the arrow of the pen button, and the opacity of the highlighter, set with a slider in five steps." loading="lazy">
+</figure>
 
 <h2 id="pen-settings">Pen settings</h2>
-<p>Below the three pens, the pen menu has its switches:</p>
+<p>Below the pens, the pen menu has its switches:</p>
 <ul>
   <li><span class="ui">Pressure sensitivity</span> (ballpoint and highlighter): press harder for a thicker line. On by default.</li>
   <li><span class="ui">Hold for shape</span> (every pen and the highlighter): hold the pen still at the end of a stroke, and it becomes a clean shape or a straight line. Off by default. See below.</li>
 </ul>
 <p>Each pen remembers its own switches.</p>
-<p>The side button of your pen can switch to the lasso, the eraser, the highlighter or your previous tool while you hold it, and the pen cursor can show your pen's color and size. With a keyboard, <kbd>P</kbd> picks the pen you used last. See <a href="{{link:guide/pen-and-mouse-buttons}}">Pen and mouse buttons</a>.</p>
+<p>The side button of your pen can switch to the lasso, the eraser, the highlighter or your previous tool while you hold it, and the pen cursor can show your pen's color and size. With a keyboard, <kbd>P</kbd> picks the pen you used last. See <a href="{{link:guide/pen-and-mouse-buttons}}">Pen and mouse buttons</a>. Since Noteic 1.9, you can also give each pen a key of its own under <span class="ui">…</span> › <span class="ui">Settings</span> › <span class="ui">Keyboard</span>, see <a href="{{link:guide/settings#keyboard}}">Settings › Keyboard</a>.</p>
 
 <h2 id="hold-for-shape">Hold for shape</h2>
 <p>Draw a shape or a line by hand, and let Noteic clean it up while the pen is still on the page.</p>
@@ -40,10 +47,10 @@ description: Ballpoint, fountain pen and calligraphy pen in Noteic: pressure, wi
 <ul>
   <li><strong>Closed strokes</strong> become a clean rectangle, triangle, ellipse, circle or polygon.</li>
   <li><strong>Open strokes</strong> become a straight line. A line that is almost horizontal or vertical snaps exactly horizontal or vertical.</li>
-  <li><strong>Arrows and curves:</strong> since Noteic 1.8, a hand-drawn arrow becomes a clean arrow, also a double or curved arrow, and with the head drawn as a second stroke. An arc becomes a clean curve. The head keeps the size you drew. This works with the three pens, not with the highlighter.</li>
+  <li><strong>Arrows and curves:</strong> since Noteic 1.8, a hand-drawn arrow becomes a clean arrow, also a double or curved arrow, and with the head drawn as a second stroke. An arc becomes a clean curve. The head keeps the size you drew. This works with every pen, not with the highlighter.</li>
   <li><strong>Add a corner:</strong> after a line has snapped, keep drawing without lifting the pen. Hold again, or lift the pen, and the next piece is straight too.</li>
   <li>The result is ink in the pen you write with, in its color and width. With the calligraphy pen, the line still gets thick and thin with the direction.</li>
-  <li>It works with the ballpoint, the fountain pen, the calligraphy pen and the <a href="{{link:guide/highlighter#hold-for-shape}}">highlighter</a>, with a pen and with the mouse, also in the <a href="{{link:guide/zoom-window#shapes-in-the-strip}}">zoom window</a>.</li>
+  <li>It works with every pen and the <a href="{{link:guide/highlighter#hold-for-shape}}">highlighter</a>, with a pen and with the mouse, also in the <a href="{{link:guide/zoom-window#shapes-in-the-strip}}">zoom window</a>.</li>
   <li><kbd>Ctrl</kbd>+<kbd>Z</kbd> removes the whole shape.</li>
   <li>Very small strokes, up to about 5 mm, are never turned into a shape, so dots and small letters stay handwriting.</li>
 </ul>
@@ -56,7 +63,7 @@ description: Ballpoint, fountain pen and calligraphy pen in Noteic: pressure, wi
 <h3 id="fast-pen-tip">Fast pen tip</h3>
 <p>Windows draws the newest ink right at the tip of your pen, a moment before the ink of Noteic arrives. It only changes what you see while you write, not the finished stroke.</p>
 <ul>
-  <li>It works with the ballpoint, the fountain pen and the calligraphy pen, not with the highlighter.</li>
+  <li>It works with every pen, not with the highlighter.</li>
   <li>It needs Windows 11 24H2 or newer and a pen.</li>
   <li>If your PC cannot use it, the switch is grayed out and the row says why: <span class="ui">Needs Windows 11 24H2 or newer</span>, <span class="ui">Not available on this device</span>, <span class="ui">No pen found</span> or <span class="ui">Not available with compatible graphics</span>. For compatible graphics, see <a href="{{link:support#if-noteic-closes-unexpectedly}}">Support</a>.</li>
 </ul>
@@ -66,7 +73,7 @@ description: Ballpoint, fountain pen and calligraphy pen in Noteic: pressure, wi
 <p>Without a pen, the switch is grayed out and the row says <span class="ui">No pen found</span>.</p>
 
 <h3 id="ink-prediction">Ink prediction</h3>
-<p>The ink runs a little ahead of the pen tip. That shortens the visible gap between tip and line, but it can overshoot briefly when you lift the pen. It applies to the three pens, not to the see-through ink of the highlighter.</p>
+<p>The ink runs a little ahead of the pen tip. That shortens the visible gap between tip and line, but it can overshoot briefly when you lift the pen. It applies to every pen, not to the see-through ink of the highlighter.</p>
 <div class="table-wrap">
 <table>
   <tbody>
@@ -102,7 +109,7 @@ description: Ballpoint, fountain pen and calligraphy pen in Noteic: pressure, wi
 <p>The toolbar shows four widths, each drawn as thick as it writes.</p>
 <ul>
   <li>Tap a width to use it. If another tool is active, Noteic switches back to the pen.</li>
-  <li>Tap the active width again to fine-tune it with a slider in millimeters: from 0.1 mm up to 2 mm for ballpoint and fountain pen, and up to 4 mm for the calligraphy nib.</li>
+  <li>Tap the active width again to fine-tune it with a slider in millimeters: from 0.1 mm up to 2 mm, and up to 4 mm for the calligraphy nib.</li>
   <li><span class="ui">Switch palette</span> swaps between two sets of widths.</li>
 </ul>
 

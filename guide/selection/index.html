@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Selection and lasso &#183; Noteic</title>
-<meta name="description" content="Select with the lasso or a rectangle in Noteic, then move, scale, rotate, flip, copy, recolor with your toolbar colors, save as a sticker or drag your selection onto another page.">
+<meta name="description" content="Select with the lasso or a rectangle in Noteic, then move, scale, rotate, flip, arrange, copy, recolor with your toolbar colors, save as a sticker or drag your selection onto another page.">
 <meta name="msvalidate.01" content="E3097E87B483329F33ED7D807CC28C64">
 <link rel="canonical" href="https://noteic.github.io/guide/selection/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Noteic">
 <meta property="og:title" content="Selection and lasso &#183; Noteic">
-<meta property="og:description" content="Select with the lasso or a rectangle in Noteic, then move, scale, rotate, flip, copy, recolor with your toolbar colors, save as a sticker or drag your selection onto another page.">
+<meta property="og:description" content="Select with the lasso or a rectangle in Noteic, then move, scale, rotate, flip, arrange, copy, recolor with your toolbar colors, save as a sticker or drag your selection onto another page.">
 <meta property="og:url" content="https://noteic.github.io/guide/selection/">
 <meta property="og:image" content="https://noteic.github.io/assets/img/two-windows.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -98,7 +98,7 @@
   <main class="content" id="main">
     <article>
 <h1>Selection and lasso</h1>
-<p class="lead">Circle what you want to change. Then move it, scale it, rotate it, flip it, copy it, give it a new color or drag it onto another page.</p>
+<p class="lead">Circle what you want to change. Then move it, scale it, rotate it, flip it, bring it to the front, copy it, give it a new color or drag it onto another page.</p>
 
 <h2 id="select">Select<a class="headerlink" href="#select" aria-label="Link to this section">#</a></h2>
 <ol class="steps">
@@ -124,7 +124,8 @@
   <li><strong>Stretch:</strong> drag the middle of a side.</li>
   <li><strong>Rotate:</strong> drag the round knob above the frame. Hold <kbd>Shift</kbd> for 15° steps.</li>
 </ul>
-<p>A single line, arrow or polygon also shows dots on its points. Drag them to reshape it; dragging the middle of a curved arrow or a curve bends it. A curved spline shows only its frame.</p>
+<p>A single line, arrow or polygon also shows dots on its points. Drag them to reshape it; dragging the middle of a curved arrow or a curve bends it. Since Noteic 1.9, a spline shows a dot on each point you set while drawing it: drag a dot with the pen or the mouse, and the curve follows. This works for splines you draw with Noteic 1.9 or later. See <a href="../../guide/shapes/#change-a-shape-later">Change a shape later</a>.</p>
+<p>While you drag, <kbd>Esc</kbd> cancels the drag and the selection stays as it was.</p>
 <ul>
   <li><strong>Connectors:</strong> when you move, scale or rotate a shape, its connectors follow. A selected connector shows a dot at each end: drag it onto another shape to attach the end there, or onto empty paper to release it. See <a href="../../guide/shapes/#connectors">Connectors</a>.</li>
   <li><strong>Yellow point and tilt handle:</strong> some arrows and the burst show a yellow point, and 3D shapes a round handle in the middle. See <a href="../../guide/shapes/#change-a-shape-later">Change a shape later</a>.</li>
@@ -146,6 +147,7 @@
   <li><span class="ui">Cut</span>, <span class="ui">Copy</span> and <span class="ui">Duplicate</span>.</li>
   <li><span class="ui">Save as sticker</span>: keep the selection to place it again in any note. See <a href="../../guide/stickers/">Stickers</a>.</li>
   <li><span class="ui">Flip horizontal</span> and <span class="ui">Flip vertical</span>, see below.</li>
+  <li><span class="ui">Arrange</span>: to the front or to the back, see below.</li>
   <li><span class="ui">Style</span> (the palette): line width and color, see below.</li>
   <li><span class="ui">Anchor link</span>: link the selection to a spot in your notes. See <a href="../../guide/links/">Links</a>.</li>
   <li><span class="ui">Delete</span>.</li>
@@ -159,6 +161,21 @@
   <li>Text boxes keep their text readable and only change places. For a text box on its own, the buttons don't show.</li>
   <li>A few shapes, such as the speech bubbles, the parallelogram and some 3D shapes, can't be flipped on their own: the buttons are grayed out and say “This shape can't be flipped”. Selected together with other things, they only change places.</li>
   <li>One undo takes a flip back.</li>
+</ul>
+
+<h2 id="arrange">Arrange<a class="headerlink" href="#arrange" aria-label="Link to this section">#</a></h2>
+<p>Since Noteic 1.9, you decide what lies on top when things overlap.</p>
+<ol class="steps">
+  <li>Select what you want to move up or down.</li>
+  <li>Tap <span class="ui">Arrange</span> in the selection bar, next to the flip buttons.</li>
+  <li>Choose <span class="ui">Bring to front</span>, <span class="ui">Bring forward</span>, <span class="ui">Send backward</span> or <span class="ui">Send to back</span>.</li>
+</ol>
+<ul>
+  <li>With a keyboard: <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>]</kbd> brings to the front, <kbd>Ctrl</kbd>+<kbd>]</kbd> forward, <kbd>Ctrl</kbd>+<kbd>[</kbd> backward and <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>[</kbd> to the back. Rest the pointer on an entry of the menu to see its keys on your keyboard.</li>
+  <li><span class="ui">Bring forward</span> and <span class="ui">Send backward</span> move past the next item that overlaps.</li>
+  <li>Arrange changes the order among items of the same kind, for example images among images, shapes among shapes or ink among ink. The layers stay as they are: highlighter always stays behind your writing.</li>
+  <li>Entries that would change nothing are grayed out. Locked items stay where they are.</li>
+  <li>One undo takes it back.</li>
 </ul>
 
 <h2 id="style-and-color">Style and color<a class="headerlink" href="#style-and-color" aria-label="Link to this section">#</a></h2>
@@ -194,6 +211,7 @@
       <li><a href="#small-selections">Small selections</a></li>
       <li><a href="#the-selection-bar">The selection bar</a></li>
       <li><a href="#flip">Flip</a></li>
+      <li><a href="#arrange">Arrange</a></li>
       <li><a href="#style-and-color">Style and color</a></li>
       <li><a href="#copy-and-paste">Copy and paste</a></li>
     </ul>

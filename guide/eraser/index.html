@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eraser &#183; Noteic</title>
-<meta name="description" content="Erase whole strokes or an area in Noteic, erase only highlighter or memo tape, clear a page, and erase with the back of your pen.">
+<meta name="description" content="Erase whole strokes, only what you touch with the Pixel eraser, or an area in Noteic, erase only highlighter or memo tape, clear a page, and erase with the back of your pen.">
 <meta name="msvalidate.01" content="E3097E87B483329F33ED7D807CC28C64">
 <link rel="canonical" href="https://noteic.github.io/guide/eraser/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Noteic">
 <meta property="og:title" content="Eraser &#183; Noteic">
-<meta property="og:description" content="Erase whole strokes or an area in Noteic, erase only highlighter or memo tape, clear a page, and erase with the back of your pen.">
+<meta property="og:description" content="Erase whole strokes, only what you touch with the Pixel eraser, or an area in Noteic, erase only highlighter or memo tape, clear a page, and erase with the back of your pen.">
 <meta property="og:url" content="https://noteic.github.io/guide/eraser/">
 <meta property="og:image" content="https://noteic.github.io/assets/img/two-windows.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -98,7 +98,7 @@
   <main class="content" id="main">
     <article>
 <h1>Eraser</h1>
-<p class="lead">Erase whole strokes or a whole area, choose what the eraser removes, or simply flip your pen.</p>
+<p class="lead">Erase whole strokes, only the part you touch, or a whole area, choose what the eraser removes, or simply flip your pen.</p>
 
 <h2 id="erase">Erase<a class="headerlink" href="#erase" aria-label="Link to this section">#</a></h2>
 <ol class="steps">
@@ -106,11 +106,30 @@
   <li>Choose a mode:
     <ul>
       <li><span class="ui">Stroke</span>: removes every stroke you touch, as a whole. It also removes shapes when you touch their outline, and memo tape. Set the size from 0.5 to 20 mm.</li>
+      <li><span class="ui">Pixel</span>: erases only what you touch. See <a href="#pixel-eraser">Pixel eraser</a>.</li>
       <li><span class="ui">Area</span>: drag a rectangle. When you lift the pen, everything it touches is removed, including text boxes and images.</li>
     </ul>
   </li>
   <li>Erase on the page. One erase can be undone with <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
 </ol>
+<p><span class="ui">Stroke</span> is the mode from the start. Since Noteic 1.9, Noteic keeps the mode you chose after a restart.</p>
+
+<h2 id="pixel-eraser">Pixel eraser<a class="headerlink" href="#pixel-eraser" aria-label="Link to this section">#</a></h2>
+<p>Since Noteic 1.9, the eraser can take just a piece out of your writing, for example a few letters from the middle of a word.</p>
+<ol class="steps">
+  <li>Tap <span class="ui">Eraser</span> in the toolbar and choose <span class="ui">Pixel</span>, the middle of the three modes.</li>
+  <li>Set the size from 0.5 to 20 mm. <span class="ui">Stroke</span> and <span class="ui">Pixel</span> each keep their own size.</li>
+  <li>Erase over your writing. Only what the eraser touches goes, the rest of the stroke stays.</li>
+</ol>
+<ul>
+  <li>It erases pen ink and highlighter the same way.</li>
+  <li>Shapes, memo tape and filled strokes that it touches are removed as a whole, as with <span class="ui">Stroke</span>.</li>
+  <li>Text boxes, images, tables and formulas stay. To remove them, use <span class="ui">Area</span> or select and delete them.</li>
+  <li>One erase can be undone with <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
+</ul>
+<figure>
+  <img src="../../assets/img/new-1-9-pixel-eraser.jpg" width="1280" height="720" alt="The Pixel eraser takes a piece out of the middle of a handwritten word. The eraser menu shows Stroke, Pixel and Area, with Pixel chosen." loading="lazy">
+</figure>
 
 <h2 id="what-the-eraser-removes">What the eraser removes<a class="headerlink" href="#what-the-eraser-removes" aria-label="Link to this section">#</a></h2>
 <p>Under <span class="ui">Erases</span>:</p>
@@ -143,6 +162,7 @@
     <p class="toc-title">On this page</p>
     <ul>
       <li><a href="#erase">Erase</a></li>
+      <li><a href="#pixel-eraser">Pixel eraser</a></li>
       <li><a href="#what-the-eraser-removes">What the eraser removes</a></li>
       <li><a href="#more-options">More options</a></li>
       <li><a href="#erase-with-your-pen">Erase with your pen</a></li>

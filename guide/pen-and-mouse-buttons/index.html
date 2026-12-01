@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pen and mouse buttons &#183; Noteic</title>
-<meta name="description" content="Switch tools in Noteic with the side button of your pen, the right mouse button or the keys P, H, E and L, and choose a pen cursor: dot, crosshair or arrow.">
+<meta name="description" content="Switch tools in Noteic with the side button of your pen, the right mouse button or keys you choose, and pick a pen cursor: dot, crosshair, arrow or your own .cur file.">
 <meta name="msvalidate.01" content="E3097E87B483329F33ED7D807CC28C64">
 <link rel="canonical" href="https://noteic.github.io/guide/pen-and-mouse-buttons/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Noteic">
 <meta property="og:title" content="Pen and mouse buttons &#183; Noteic">
-<meta property="og:description" content="Switch tools in Noteic with the side button of your pen, the right mouse button or the keys P, H, E and L, and choose a pen cursor: dot, crosshair or arrow.">
+<meta property="og:description" content="Switch tools in Noteic with the side button of your pen, the right mouse button or keys you choose, and pick a pen cursor: dot, crosshair, arrow or your own .cur file.">
 <meta property="og:url" content="https://noteic.github.io/guide/pen-and-mouse-buttons/">
 <meta property="og:image" content="https://noteic.github.io/assets/img/two-windows.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -144,6 +144,7 @@
 </table>
 </div>
 <p>Press the key alone, without <kbd>Ctrl</kbd>, <kbd>Shift</kbd> or <kbd>Alt</kbd>. Keys do nothing while you type in a text box or a search field, and a tool set to <span class="ui">Off</span> in <a href="../../guide/toolbar/">Customize the toolbar</a> is not picked. All other keys are in <a href="../../guide/shortcuts/">Keyboard shortcuts</a>.</p>
+<p>These are the keys from the start. Since Noteic 1.9, you can change them and give every tool and every pen a key of its own under <span class="ui">…</span> › <span class="ui">Settings</span> › <span class="ui">Keyboard</span>. There, the number keys can also pick your toolbar colors. See <a href="../../guide/settings/#keyboard">Settings › Keyboard</a>.</p>
 
 <h2 id="pen-cursor">Pen cursor<a class="headerlink" href="#pen-cursor" aria-label="Link to this section">#</a></h2>
 <p>Choose what you see where your pen hovers, under <span class="ui">…</span> › <span class="ui">Settings</span> › <span class="ui">Pen, touch &amp; mouse</span> › <span class="ui">Pen cursor</span>:</p>
@@ -151,13 +152,27 @@
 <table>
   <tbody>
     <tr><th scope="row">Default</th><td>The pointer Windows shows.</td></tr>
-    <tr><th scope="row">Dot</th><td>A dot in your pen's color and size that follows the zoom. The <span class="ui">Stroke</span> eraser shows its size as a ring.</td></tr>
+    <tr><th scope="row">Dot</th><td>A dot in your pen's color and size that follows the zoom. The <span class="ui">Stroke</span> and <span class="ui">Pixel</span> erasers show their size as a ring.</td></tr>
     <tr><th scope="row">Crosshair</th><td>A thin cross marks the pen tip.</td></tr>
     <tr><th scope="row">Arrow</th><td>The usual pointer, also for the pen.</td></tr>
+    <tr><th scope="row">Custom</th><td>Your own cursor from a <code>.cur</code> file. See below.</td></tr>
   </tbody>
 </table>
 </div>
 <p>Your choice applies to pens, highlighter, shapes and the eraser, with pen and mouse. Selection, text boxes, Pan and memo tape keep their own pointers.</p>
+
+<h3 id="your-own-pen-cursor">Your own pen cursor<a class="headerlink" href="#your-own-pen-cursor" aria-label="Link to this section">#</a></h3>
+<p>Since Noteic 1.9, you can use a cursor file of your own.</p>
+<ol class="steps">
+  <li>Open <span class="ui">…</span> › <span class="ui">Settings</span> › <span class="ui">Pen, touch &amp; mouse</span>.</li>
+  <li>Under <span class="ui">Pen cursor</span>, tap <span class="ui">Custom</span>.</li>
+  <li>The first time, Noteic asks for a file: in <span class="ui">Choose a pen cursor</span>, pick a <code>.cur</code> file.</li>
+</ol>
+<ul>
+  <li>Noteic keeps a copy of the file and shows a preview with its size and where its tip is. <span class="ui">Change…</span> picks another file, <span class="ui">Remove</span> goes back to <span class="ui">Default</span> and deletes the copy.</li>
+  <li>Your cursor shows with pens, highlighter and shapes. The <span class="ui">Stroke</span> and <span class="ui">Pixel</span> erasers show a ring.</li>
+  <li>Noteic takes static cursors up to 1 MB, with images up to 256 × 256 pixels. Animated cursors (<code>.ani</code>) and icons don't work; if a file can't be used, Noteic says why and keeps your current cursor.</li>
+</ul>
 <figure>
   <img src="../../assets/img/new-1-6-what-else.jpg" width="1280" height="720" alt="The Pen cursor setting with Default, dot, crosshair and arrow, and a dot in the color of the pen next to handwriting. On the left, memo tape in the four new patterns." loading="lazy">
 </figure>

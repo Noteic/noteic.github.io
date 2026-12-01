@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PDF &#183; Noteic</title>
-<meta name="description" content="Import PDFs into Noteic, write on them, select their text to copy, highlight or underline it, and export your notes or a whiteboard as a vector PDF. Plus images from files, websites and the clipboard.">
+<meta name="description" content="Import PDFs into Noteic, also password-protected ones and PDFs with form fields, write on them, select their text to copy, highlight or underline it, and export your notes or a whiteboard as a vector PDF. Plus images from files, websites and the clipboard.">
 <meta name="msvalidate.01" content="E3097E87B483329F33ED7D807CC28C64">
 <link rel="canonical" href="https://noteic.github.io/guide/pdf/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Noteic">
 <meta property="og:title" content="PDF &#183; Noteic">
-<meta property="og:description" content="Import PDFs into Noteic, write on them, select their text to copy, highlight or underline it, and export your notes or a whiteboard as a vector PDF. Plus images from files, websites and the clipboard.">
+<meta property="og:description" content="Import PDFs into Noteic, also password-protected ones and PDFs with form fields, write on them, select their text to copy, highlight or underline it, and export your notes or a whiteboard as a vector PDF. Plus images from files, websites and the clipboard.">
 <meta property="og:url" content="https://noteic.github.io/guide/pdf/">
 <meta property="og:image" content="https://noteic.github.io/assets/img/two-windows.jpg">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
@@ -112,11 +112,22 @@
   <li>Tap <span class="ui">Import</span>.</li>
 </ol>
 <p>The pages are added after the current page, each in its own PDF size. If the note only has one empty page, that page is replaced. You can undo the import.</p>
-<p><strong>Bookmarks:</strong> if the PDF has bookmarks, the ones of the pages you import are added to the <a href="../../guide/outline/#pdf-bookmarks">outline</a> of your note. Open it with the page number in the toolbar or <kbd>Ctrl</kbd>+<kbd>G</kbd>, then <span class="ui">Outline</span>.</p>
+<p><strong>Bookmarks:</strong> if the PDF has bookmarks, the ones of the pages you import are added to the <a href="../../guide/outline/#pdf-bookmarks">outline</a> of your note. Open it with the page number in the toolbar or <kbd>Ctrl</kbd>+<kbd>G</kbd>, then <span class="ui">Outline</span>. Since Noteic 1.9, a bookmark that points to a place on its page takes you right there.</p>
 <p><strong>New note from a PDF:</strong> in the <a href="../../guide/library/">library</a>, right-click or press and hold a Chapter and choose <span class="ui">Import PDF…</span>. Noteic creates a new note named after the PDF.</p>
+
+<h3 id="password-protected-pdfs">Password-protected PDFs<a class="headerlink" href="#password-protected-pdfs" aria-label="Link to this section">#</a></h3>
+<p>Since Noteic 1.9, you can import a PDF that needs a password to open.</p>
+<ol class="steps">
+  <li>Choose the PDF under <span class="ui">…</span> › <span class="ui">Import PDF</span> as usual.</li>
+  <li><span class="ui">Open protected PDF</span> appears with the name of the file. Type the <span class="ui">Password</span> and tap <span class="ui">Open</span>. If it is wrong, Noteic says “Wrong password. Try again.”; <span class="ui">Cancel</span> stops the import.</li>
+  <li>Pick the pages and import them as usual.</li>
+</ol>
+<div class="note"><strong>Good to know</strong>Noteic stores an unlocked copy of the PDF in your note, without the password. Anyone who can open the note sees these pages, also when you share the note.</div>
 
 <h2 id="write-on-pdf-pages">Write on PDF pages<a class="headerlink" href="#write-on-pdf-pages" aria-label="Link to this section">#</a></h2>
 <p>The PDF is the page background: every tool writes on top of it. Use <a href="../../guide/pages-and-paper/#extend-a-page">Extend page borders</a> to add room around a PDF page; the paper style you pick fills the new area. With <a href="../../guide/dark-pages/">Dark pages</a> on, PDF pages stay as they are.</p>
+<h3 id="form-fields">Form fields<a class="headerlink" href="#form-fields" aria-label="Link to this section">#</a></h3>
+<p>Since Noteic 1.9, the form fields of a PDF, such as text fields and check boxes, show on the page with what was filled in, and they stay in <a href="#export-as-pdf">Export as PDF</a>. You fill them in by writing on top, like on paper: in Noteic, and in the exported PDF, they are part of the page and can't be typed into.</p>
 <div class="note"><strong>If a PDF page stays empty</strong>When one page of a PDF has made the PDF engine crash twice, Noteic skips that page from then on: it shows without its PDF content, and <span class="ui">Select text</span> and search find no text on it. All other pages work as usual. Noteic tries the page again after its next update.</div>
 
 <h2 id="select-text">Select text<a class="headerlink" href="#select-text" aria-label="Link to this section">#</a></h2>
@@ -155,8 +166,9 @@
   <li>Pick the pages, or tap <span class="ui">Only this page</span>.</li>
   <li>Choose where to save. When it is done, Noteic offers to open the file.</li>
 </ol>
-<p>The export is a vector PDF: sharp at any zoom. It contains your paper and patterns, imported PDF pages, images, ink, highlighter, fills, shapes, text, formulas and memo tape (covered).</p>
-<p><strong>Bookmarks:</strong> if your note has an <a href="../../guide/outline/">outline</a>, Noteic writes it into the PDF as bookmarks, for the pages you export.</p>
+<p>Since Noteic 1.9, a longer export shows its progress: <span class="ui">Exporting PDF…</span> with <span class="ui">Page 3 of 12</span> and a bar. <span class="ui">Cancel</span> or <kbd>Esc</kbd> stops it; Noteic then says <span class="ui">Canceling…</span> until it has stopped.</p>
+<p>The export is a vector PDF: sharp at any zoom. It contains your paper and patterns, imported PDF pages with their form fields, images, ink, highlighter, fills, shapes, text, formulas and memo tape (covered).</p>
+<p><strong>Bookmarks:</strong> if your note has an <a href="../../guide/outline/">outline</a>, Noteic writes it into the PDF as bookmarks, for the pages you export. Entries that came from a PDF bookmark with a place on its page keep that place.</p>
 <p>On a <a href="../../guide/whiteboard/">whiteboard</a>, you choose under <span class="ui">Save as type</span> instead: the visible area on A4 or A3, or the whole whiteboard in sheets. See <a href="../../guide/whiteboard/#export-as-pdf">Whiteboard › Export as PDF</a>. <span class="ui">Import PDF</span> is only in page-based notes.</p>
 
 <h2 id="images">Images<a class="headerlink" href="#images" aria-label="Link to this section">#</a></h2>

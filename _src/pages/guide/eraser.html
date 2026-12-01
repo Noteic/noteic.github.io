@@ -1,9 +1,9 @@
 <!--
 title: Eraser
-description: Erase whole strokes or an area in Noteic, erase only highlighter or memo tape, clear a page, and erase with the back of your pen.
+description: Erase whole strokes, only what you touch with the Pixel eraser, or an area in Noteic, erase only highlighter or memo tape, clear a page, and erase with the back of your pen.
 -->
 <h1>Eraser</h1>
-<p class="lead">Erase whole strokes or a whole area, choose what the eraser removes, or simply flip your pen.</p>
+<p class="lead">Erase whole strokes, only the part you touch, or a whole area, choose what the eraser removes, or simply flip your pen.</p>
 
 <h2 id="erase">Erase</h2>
 <ol class="steps">
@@ -11,11 +11,30 @@ description: Erase whole strokes or an area in Noteic, erase only highlighter or
   <li>Choose a mode:
     <ul>
       <li><span class="ui">Stroke</span>: removes every stroke you touch, as a whole. It also removes shapes when you touch their outline, and memo tape. Set the size from 0.5 to 20 mm.</li>
+      <li><span class="ui">Pixel</span>: erases only what you touch. See <a href="#pixel-eraser">Pixel eraser</a>.</li>
       <li><span class="ui">Area</span>: drag a rectangle. When you lift the pen, everything it touches is removed, including text boxes and images.</li>
     </ul>
   </li>
   <li>Erase on the page. One erase can be undone with <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
 </ol>
+<p><span class="ui">Stroke</span> is the mode from the start. Since Noteic 1.9, Noteic keeps the mode you chose after a restart.</p>
+
+<h2 id="pixel-eraser">Pixel eraser</h2>
+<p>Since Noteic 1.9, the eraser can take just a piece out of your writing, for example a few letters from the middle of a word.</p>
+<ol class="steps">
+  <li>Tap <span class="ui">Eraser</span> in the toolbar and choose <span class="ui">Pixel</span>, the middle of the three modes.</li>
+  <li>Set the size from 0.5 to 20 mm. <span class="ui">Stroke</span> and <span class="ui">Pixel</span> each keep their own size.</li>
+  <li>Erase over your writing. Only what the eraser touches goes, the rest of the stroke stays.</li>
+</ol>
+<ul>
+  <li>It erases pen ink and highlighter the same way.</li>
+  <li>Shapes, memo tape and filled strokes that it touches are removed as a whole, as with <span class="ui">Stroke</span>.</li>
+  <li>Text boxes, images, tables and formulas stay. To remove them, use <span class="ui">Area</span> or select and delete them.</li>
+  <li>One erase can be undone with <kbd>Ctrl</kbd>+<kbd>Z</kbd>.</li>
+</ul>
+<figure>
+  <img src="{{root}}assets/img/new-1-9-pixel-eraser.jpg" width="1280" height="720" alt="The Pixel eraser takes a piece out of the middle of a handwritten word. The eraser menu shows Stroke, Pixel and Area, with Pixel chosen." loading="lazy">
+</figure>
 
 <h2 id="what-the-eraser-removes">What the eraser removes</h2>
 <p>Under <span class="ui">Erases</span>:</p>
