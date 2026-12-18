@@ -12,7 +12,7 @@ description: Noteic settings in one window with eight categories: Appearance, Wr
   <li>Close Settings with the ×, with <kbd>Esc</kbd>, with <kbd>Ctrl</kbd>+<kbd>,</kbd> or with a tap outside the window.</li>
 </ol>
 <ul>
-  <li>Switches and choices apply right away. Only <span class="ui">Smooth page motion</span> needs a restart of Noteic.</li>
+  <li>Switches and choices apply right away. Only <span class="ui">New drawing engine</span> and <span class="ui">Smooth page motion</span> need a restart of Noteic.</li>
   <li>In a narrow window, Settings first shows the list of categories. Tap one to open it; the arrow at the top goes back to the list.</li>
   <li>If your PC or your pen cannot use a setting, its switch is grayed out and the row says why.</li>
 </ul>
@@ -31,7 +31,7 @@ description: Noteic settings in one window with eight categories: Appearance, Wr
 
 <h2 id="writing">Writing</h2>
 <ul>
-  <li><span class="ui">Ink prediction</span>: <span class="ui">Off</span>, <span class="ui">Gentle</span>, <span class="ui">Full</span> or <span class="ui">Max</span> (8, 16 or 24 ms ahead). The ink runs a little ahead of the pen tip, which shortens the visible gap, but can overshoot briefly when you lift the pen. From the start it is <span class="ui">Off</span> while Fast pen tip draws the tip, and <span class="ui">Gentle</span> otherwise. Since Noteic 1.8, a level you choose also works at the Fast pen tip. See <a href="{{link:guide/pens#ink-prediction}}">Ink prediction</a>.</li>
+  <li><span class="ui">Ink prediction</span>: <span class="ui">Off</span>, <span class="ui">Gentle</span>, <span class="ui">Full</span> or <span class="ui">Max</span> (8, 16 or 24 ms ahead). The ink runs a little ahead of the pen tip, which shortens the visible gap, but can overshoot briefly when you lift the pen. From the start it is <span class="ui">Gentle</span>, since Noteic 2.0 also while Fast pen tip draws the tip. Since Noteic 1.8, a level you choose also works at the Fast pen tip. See <a href="{{link:guide/pens#ink-prediction}}">Ink prediction</a>.</li>
   <li><span class="ui">Fast pen tip</span>: Windows draws the newest ink right at the tip of your pen. For all pens, not the highlighter. Needs Windows 11 24H2 or newer. See <a href="{{link:guide/pens#fast-pen-tip}}">Fast pen tip</a>.</li>
   <li><span class="ui">Earlier pen input</span>: hands new strokes to the ink a few milliseconds sooner. May use a little more battery. See <a href="{{link:guide/pens#earlier-pen-input}}">Earlier pen input</a>.</li>
   <li><span class="ui">Haptic feedback</span>: a pen with haptics vibrates on snapping, erasing and lasso selection. It follows the haptic signals setting in Windows. See <a href="{{link:guide/pens#haptic-feedback}}">Haptic feedback</a>.</li>
@@ -84,10 +84,11 @@ description: Noteic settings in one window with eight categories: Appearance, Wr
 
 <h2 id="pages">Pages</h2>
 <ul>
-  <li><span class="ui">Smooth page motion</span>: heavy pages use prepared tiles while you zoom and scroll. Off by default. Restart Noteic to apply a change.</li>
-  <li><span class="ui">Paper &amp; size</span>: opens the page menu for the background, grid and size of the current page. The arrow at its top brings you back to Settings. See <a href="{{link:guide/pages-and-paper}}">Pages and paper</a>.</li>
+  <li id="new-drawing-engine"><span class="ui">New drawing engine</span>: since Noteic 2.0, Noteic draws your pages with a new engine, for smoother scrolling and zooming, even on pages full of ink and in large PDFs. On from the start. Restart Noteic to apply a change. If Noteic closed unexpectedly while starting, it draws the way it did before for that session, and the switch stays as you set it.</li>
+  <li><span class="ui">Smooth page motion</span>: heavy pages use prepared tiles while you zoom and scroll. Off by default. Restart Noteic to apply a change. Since Noteic 2.0, it shows only while <span class="ui">New drawing engine</span> is off.</li>
+  <li><span class="ui">Paper &amp; size</span>: opens <span class="ui">Paper &amp; size</span> with the background, grid and size of the current page. The arrow at its top brings you back to Settings. See <a href="{{link:guide/pages-and-paper}}">Pages and paper</a>.</li>
 </ul>
-<p>You also reach the page menu directly with <span class="ui">…</span> › <span class="ui">Paper &amp; size</span>.</p>
+<p>You also reach it from the toolbar: tap the arrow next to the page count and choose <span class="ui">Paper &amp; size</span>. On a whiteboard, it is in the <span class="ui">…</span> menu. See <a href="{{link:guide/pages-and-paper#page-menu}}">Pages and paper</a>.</p>
 
 <h2 id="text">Text</h2>
 <p><span class="ui">Default text box font</span> shows the font, size and color for new text boxes. To change it, set up a text box the way you like and choose <span class="ui">…</span> › <span class="ui">Set as default</span> in its toolbar. <span class="ui">Reset</span> goes back to Segoe UI, 12 pt, black.</p>
@@ -104,7 +105,7 @@ description: Noteic settings in one window with eight categories: Appearance, Wr
 
 <h2 id="about">About</h2>
 <ul>
-  <li><strong>Noteic</strong> with your version, for example Version 1.9.0.0.</li>
+  <li><strong>Noteic</strong> with your version, for example Version 2.0.0.0.</li>
   <li><span class="ui">What's new</span>: the highlights of your version in a small window. There, <span class="ui">All versions</span> opens the <a href="{{link:whats-new}}">What's new</a> page of this website, <span class="ui">r/Noteic</span> opens the subreddit and <span class="ui">Rate us</span> opens the rating in the Microsoft Store. A red <span class="ui">NEW</span> label marks the row until you have opened it.</li>
   <li><span class="ui">r/Noteic on Reddit</span>: questions, ideas and news about updates, in your browser.</li>
   <li><span class="ui">Contact</span>: opens your e-mail app with a new message to the developer. See <a href="{{link:support}}">Support</a>.</li>

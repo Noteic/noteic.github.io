@@ -22,7 +22,7 @@
 <script src="assets/site.js?v=57b72942" defer></script>
 </head>
 <body class="landing" data-root="" data-index="">
-<div class="announce"><span class="dot" aria-hidden="true"></span>New in Noteic 1.9: a pencil, a felt pen and a brush pen, a pixel eraser and your own keys for every tool. <a href="whats-new/">See what's new →</a></div>
+<div class="announce"><span class="dot" aria-hidden="true"></span>New in Noteic 2.0: smoother scrolling and zooming, pages in your toolbar and sharp highlighter corners. <a href="whats-new/">See what's new →</a></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="top">
   <div class="top-inner">
@@ -112,18 +112,20 @@
       "@id": "https://noteic.github.io/#app",
       "name": "Noteic",
       "alternateName": "Noteic - Handwritten Notes & PDF Annotation",
-      "description": "A notebook for Windows, made for writing by hand: fast, pressure-sensitive ink on real pages or on a whiteboard that grows as you write, a pencil, a felt pen and a brush pen, a pixel eraser, scribble to erase, a zoom window for writing small, handwriting search, PDF annotation, shapes, ruler and protractor, text with LaTeX formulas, stickers, memo tape, dark pages and handwriting to text.",
+      "description": "A notebook for Windows, made for writing by hand: fast, pressure-sensitive ink on real pages or on a whiteboard that grows as you write, smooth scrolling and zooming even on pages full of ink, a pencil, a felt pen and a brush pen, a pixel eraser, scribble to erase, a zoom window for writing small, handwriting search, PDF annotation, shapes, ruler and protractor, text with LaTeX formulas, stickers, memo tape, dark pages and handwriting to text.",
       "url": "https://noteic.github.io/",
       "image": "https://noteic.github.io/assets/img/two-windows.jpg",
       "screenshot": "https://noteic.github.io/assets/img/two-windows.jpg",
       "applicationCategory": "ProductivityApplication",
       "operatingSystem": "Windows 10 version 2004 or later, Windows 11",
       "processorRequirements": "ARM64 or x64",
-      "softwareVersion": "1.9.0.0",
+      "softwareVersion": "2.0.0.0",
       "featureList": [
         "Whiteboard: one page that grows on all four sides as you write, up to about 10.3 × 21.2 m",
         "Search your handwriting, typed text and PDF text, read offline on the device",
         "Low-latency, pressure-sensitive ink with no re-sharpening when you lift the pen",
+        "A new drawing engine for smooth scrolling and zooming, even on pages full of ink and in large PDFs",
+        "Page count, a button for a new page and a page menu in the toolbar",
         "Scribble to erase, and a tap with two fingers to undo, with three to redo",
         "Zoom window: write large in a strip, and the ink lands small on the page",
         "Pixel eraser: erase only what you touch, down to a piece of a word",
@@ -152,7 +154,7 @@
 <section class="hero">
   <div class="hero-bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
   <div class="wrap">
-    <a class="eyebrow-link reveal" href="whats-new/"><b>New in 1.9</b>A pencil, a felt pen and a brush pen, a pixel eraser and your own keys</a>
+    <a class="eyebrow-link reveal" href="whats-new/"><b>New in 2.0</b>Smoother pages, pages in your toolbar and sharp highlighter corners</a>
     <h1 class="reveal" style="--d:1">Handwritten notes, with ink that <span class="grad">keeps up with your pen</span>.</h1>
     <p class="lead reveal" style="--d:2">Noteic is a free notebook for Windows, made for the Surface Pen and other Windows pens. Real pages or a whiteboard, no account, no subscription.</p>
     <div class="actions reveal" style="--d:3">
@@ -180,25 +182,23 @@
 <section class="section alt">
   <div class="wrap">
     <div class="section-head reveal">
-      <span class="kicker">New in 1.9</span>
-      <h2 id="three-new-pens-your-keys-your-cursor">Three new pens. <span class="grad">Your keys, your cursor.</span></h2>
-      <p>Write with a pencil, a felt pen or a brush pen, erase just a piece of a word, and give every tool a key of your own.</p>
+      <span class="kicker">New in 2.0</span>
+      <h2 id="smoother-pages-pages-in-your-toolbar">Smoother pages. <span class="grad">Pages in your toolbar.</span></h2>
+      <p>A new drawing engine scrolls and zooms smoothly, even on pages full of ink and in large PDFs, and a new page or the page menu is one tap away.</p>
     </div>
     <ul class="mini-grid">
-      <li class="reveal"><a class="mini" href="guide/pens/#choose-a-pen"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19l1.2-4.2L16.5 4.5a2.1 2.1 0 0 1 3 3L9.2 17.8Z"/><path d="M14.5 6.5l3 3M6.2 14.8l3 3"/></svg></span><h3 id="pencil-felt-pen-and-brush-pen">Pencil, felt pen and brush pen</h3><p>The pencil and the brush pen react to pressure, the felt pen writes an even line. Pick them with the arrow on the pen button.</p></a></li>
-      <li class="reveal" style="--d:1"><a class="mini" href="guide/eraser/#pixel-eraser"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 20h11"/><path d="M5.6 15.4 13.4 7.6a2 2 0 0 1 2.8 0l2.2 2.2a2 2 0 0 1 0 2.8L11 20H9.2Z"/><path d="M9.4 11.6l5 5"/></svg></span><h3 id="pixel-eraser">Pixel eraser</h3><p>Erase only what you touch, down to a piece of a single word. Undo brings it back.</p></a></li>
-      <li class="reveal" style="--d:2"><a class="mini" href="guide/settings/#keyboard"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M10 9.5 12.5 8v8M10 16h5"/></svg></span><h3 id="your-own-keys">Your own keys</h3><p>Give every tool and pen a key under Settings › Keyboard, and pick your toolbar colors with the number keys.</p></a></li>
-      <li class="reveal" style="--d:3"><a class="mini" href="guide/pen-and-mouse-buttons/#pen-cursor"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3.5 10.6 20l2.6-6.8 6.8-2.6Z"/></svg></span><h3 id="your-own-pen-cursor">Your own pen cursor</h3><p>Use a .cur file as the cursor of your pen, under Settings › Pen, touch &amp; mouse › Pen cursor.</p></a></li>
+      <li class="reveal"><a class="mini" href="guide/settings/#new-drawing-engine"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="3" width="12" height="18" rx="2"/><path d="M9.5 8h5M9.5 12h5M9.5 16h3"/><path d="M2.5 9v6M21.5 9v6"/></svg></span><h3 id="smoother-pages">Smoother pages</h3><p>A new drawing engine for scrolling and zooming, even on pages full of ink and in large PDFs. It is on from the start.</p></a></li>
+      <li class="reveal" style="--d:1"><a class="mini" href="guide/pages-and-paper/#page-menu"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="7" width="19" height="10" rx="5"/><path d="M7 12h4M9 10v4"/><path d="m14.5 11 1.75 1.75L18 11"/></svg></span><h3 id="pages-in-your-toolbar">Pages in your toolbar</h3><p>Next to your page count, tap + for a new page, or the arrow to insert, move or delete a page or to change its paper.</p></a></li>
+      <li class="reveal" style="--d:2"><a class="mini" href="guide/highlighter/#sharp-corners"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="miter" aria-hidden="true"><path d="M12 4.5 20.5 19.5h-17Z"/></svg></span><h3 id="sharp-highlighter-corners">Sharp highlighter corners</h3><p>Square tips stay square from the first touch, and shapes you hold get sharp corners.</p></a></li>
+      <li class="reveal" style="--d:3"><a class="mini" href="guide/selection/#move-scale-and-rotate"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="9" width="14" height="11" rx="1"/><path d="M12 6.5V9"/><circle cx="12" cy="4" r="2"/></svg></span><h3 id="selections">Selections</h3><p>Rotating and flipping take effect right away, the handles are round, and the frame takes your accent color.</p></a></li>
     </ul>
     <div class="also reveal">
-      <h3 id="also-in-1-9">Also in 1.9</h3>
+      <h3 id="also-in-2-0">Also in 2.0</h3>
       <ul>
-        <li><a href="guide/highlighter/#opacity">Highlighter opacity in five steps</a></li>
-        <li><a href="guide/pages-and-paper/#reorder-pages">Move pages with ease</a></li>
-        <li><a href="guide/selection/#arrange">Bring to front, send to back</a></li>
-        <li><a href="guide/pdf/#password-protected-pdfs">Password-protected PDFs</a></li>
-        <li><a href="guide/#scroll-bars">Scroll bars that ignore your palm</a></li>
-        <li><a href="guide/#the-toolbar">Your tools stay after a restart</a></li>
+        <li><a href="guide/fill-and-laser/#laser-pointer">Laser pointer: your finger still scrolls</a></li>
+        <li><a href="guide/pens/#ink-prediction">Ink prediction on from the start</a></li>
+        <li><a href="whats-new/#v2-0">Heavy PDF pages load in the background</a></li>
+        <li><a href="guide/library/#open-the-library">A tidier toolbar: your library is in the Home tab</a></li>
       </ul>
       <a class="more" href="whats-new/">All changes</a>
     </div>
